@@ -1,48 +1,48 @@
 class Rkat < Formula
   desc "Minimal, high-performance agent harness for LLM-powered applications"
   homepage "https://github.com/lukacf/meerkat"
-  version "0.9.40"
+  version "0.9.41"
   license "MIT"
 
   on_macos do
     on_arm do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-0.9.40-aarch64-apple-darwin.tar.gz"
-    sha256 "ef2eee5d4ab2ee2df82c78d5891fd45a392252f3925e321582385b9600b37847"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-0.9.41-aarch64-apple-darwin.tar.gz"
+    sha256 "769ef7cc9d5b9f413764de3290bbe0e9a774c68737dc6e4e63f0315bc3c7250f"
 
   resource "rkat-rpc" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-rpc-0.9.40-aarch64-apple-darwin.tar.gz"
-    sha256 "8d8bfbb4636f7b4de34b23519395273d835c0e081817bd0d088e5e5b9ce06fda"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-rpc-0.9.41-aarch64-apple-darwin.tar.gz"
+    sha256 "11d6da24fc91ece94f57d07ae779d8561c51ea347b767c6824d9f53f7dc54e74"
   end
 
   resource "rkat-rest" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-rest-0.9.40-aarch64-apple-darwin.tar.gz"
-    sha256 "c5aed81a40b70ca80ae00704dccf92ae1348c1d36c85751259b3364a33bef913"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-rest-0.9.41-aarch64-apple-darwin.tar.gz"
+    sha256 "d7f9ae58a1ce23b45a1396475d156ba1541bb775c775b0d8c77f0912dea9f9a2"
   end
 
   resource "rkat-mcp" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-mcp-0.9.40-aarch64-apple-darwin.tar.gz"
-    sha256 "c2e3560988f2b6643f2879699062bbd15750e4fadb76834f3ffa6336880297fb"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-mcp-0.9.41-aarch64-apple-darwin.tar.gz"
+    sha256 "08c5755049b034a0d1ad62b638068c38acebe2e543ebf9b0fe56b70fe3e15ee7"
   end
 
     end
 
     on_intel do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-0.9.40-x86_64-apple-darwin.tar.gz"
-    sha256 "74d6a8d025bdcd46b1006abe38144fbaffd1f84597546acc18bd75262ac016ff"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-0.9.41-x86_64-apple-darwin.tar.gz"
+    sha256 "75d15ca1d04f04467d5f928f7cced63601cbeae780753134e28fe80cab1d5cab"
 
   resource "rkat-rpc" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-rpc-0.9.40-x86_64-apple-darwin.tar.gz"
-    sha256 "4d4e6b6ae2ebebb3891d42843955eb85cfb68e900cd9962c9e696d65ce587348"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-rpc-0.9.41-x86_64-apple-darwin.tar.gz"
+    sha256 "66567cff574ac488ded08d80390d9611b9580e635572710f409f369afe21ffc2"
   end
 
   resource "rkat-rest" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-rest-0.9.40-x86_64-apple-darwin.tar.gz"
-    sha256 "310ca509423e56dca2f93f373f4ec0620b2e4681bba21762b87ff3485285594e"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-rest-0.9.41-x86_64-apple-darwin.tar.gz"
+    sha256 "6a33c40cc9b7654fd414f3aa1bc5fd5b2fa516a90d6f6a81f5405dcc60da227e"
   end
 
   resource "rkat-mcp" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-mcp-0.9.40-x86_64-apple-darwin.tar.gz"
-    sha256 "431ac9317946883f03df2f3953dcdb265405fe7b3a3905c4353f3e8bef84301f"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-mcp-0.9.41-x86_64-apple-darwin.tar.gz"
+    sha256 "72c4ce5ff7e4cc2dc8eb7140cd2c0efc4d102574800ca11830116ddb05622c26"
   end
 
     end
@@ -50,43 +50,43 @@ class Rkat < Formula
 
   on_linux do
     on_arm do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-0.9.40-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "6267c876919790faa163a7a4e6770d96deae962e617d9eb90d7e8dfad7330fb0"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-0.9.41-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "d73738485db1ef7b268e0b1c4401528aeecb1697f44f81dfe5798422064e1adf"
 
   resource "rkat-rpc" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-rpc-0.9.40-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "1c1f498050ee0be13164588e447669c7ac22e0d979cb74c9d1ee908feaf86abe"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-rpc-0.9.41-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "a75c8a040698dc3d5cc645b3c2ebdb888fb9cb69ba7af5320a24572d2100ed1e"
   end
 
   resource "rkat-rest" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-rest-0.9.40-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "5983590a80ba347b96676ae93c3e2d0e912ab419cce17ae48dcc397be0844b1c"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-rest-0.9.41-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "bbf724fc811200e61039748a111c61b676b0fe47d132d3409b3f0aa859f5eb32"
   end
 
   resource "rkat-mcp" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-mcp-0.9.40-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "558b7b75f28a5d6c605815427ce6ee11578b4f4fd17281f02662bbcd1006d3fc"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-mcp-0.9.41-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "dd9aa7a8c6cf924d6b67fcb34398a2b6d22ec002fa30c41c57c131fd87c3d33e"
   end
 
     end
 
     on_intel do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-0.9.40-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "489c47b4ac22c145460470888823b08ca0e52d9e4df2addcb9b22f4c7ed5ca27"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-0.9.41-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "a65ebfca0b218738beb1a075204b499d79115f43d3cf55c6c0ebcbd9bf101bac"
 
   resource "rkat-rpc" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-rpc-0.9.40-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "bb050b14648aed00cdb702db0854749a36dd229a18fa03cfed835a649e092d20"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-rpc-0.9.41-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "46909ca6c3f0ccb155b9b77026d48e6c71873821dbee8fbbdbd049d34d970de5"
   end
 
   resource "rkat-rest" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-rest-0.9.40-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "0f0e3453d9effd1597e8014ba12f8db3d5ff6d0f23521b497e890794ea9512d6"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-rest-0.9.41-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "410992f41d1c8d306284300bdb93a0d4d839aead7c3ef66b1a3b3c61c30e85ae"
   end
 
   resource "rkat-mcp" do
-    url "https://github.com/lukacf/meerkat/releases/download/v0.9.40/rkat-mcp-0.9.40-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "c9c92a3d7d5c6f65476d08e415d337ad0b9c3ffc7a95148d08b54b142dad6df8"
+    url "https://github.com/lukacf/meerkat/releases/download/v0.9.41/rkat-mcp-0.9.41-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "c3089818cdab55617ef0423697fedea83d18f00dbfd43d54fe0293f56286b42c"
   end
 
     end
